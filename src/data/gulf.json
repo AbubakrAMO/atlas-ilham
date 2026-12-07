@@ -1,0 +1,567 @@
+[
+ {
+  "handle": "DMunicipality",
+  "name_ar": "بلدية دبي",
+  "name_en": "Dubai Municipality",
+  "country": "AE",
+  "city_ar": "دبي",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "campaigns",
+   "awareness",
+   "infographic",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.dm.gov.ae/"
+ },
+ {
+  "handle": "AbuDhabiDMT",
+  "name_ar": "دائرة البلديات والنقل - أبوظبي",
+  "name_en": "Abu Dhabi Department of Municipalities and Transport",
+  "country": "AE",
+  "city_ar": "أبوظبي",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "campaigns",
+   "urban",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.dmt.gov.ae/en"
+ },
+ {
+  "handle": "RTA_Dubai",
+  "name_ar": "هيئة الطرق والمواصلات في دبي",
+  "name_en": "Roads and Transport Authority Dubai",
+  "country": "AE",
+  "city_ar": "دبي",
+  "type": "transport",
+  "level": "regional",
+  "tags": [
+   "motion",
+   "video",
+   "campaigns",
+   "awareness"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://www.rta.ae/wps/portal/rta/ae/home"
+ },
+ {
+  "handle": "DXBMediaOffice",
+  "name_ar": "المكتب الإعلامي لحكومة دبي",
+  "name_en": "Dubai Media Office",
+  "country": "AE",
+  "city_ar": "دبي",
+  "type": "media",
+  "level": "regional",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.mediaoffice.ae/en"
+ },
+ {
+  "handle": "admediaoffice",
+  "name_ar": "المكتب الإعلامي لحكومة أبوظبي",
+  "name_en": "Abu Dhabi Media Office",
+  "country": "AE",
+  "city_ar": "أبوظبي",
+  "type": "media",
+  "level": "regional",
+  "tags": [
+   "photography",
+   "video",
+   "infographic"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.mediaoffice.abudhabi/en/official-social-media-channels-abu-dhabi-media-office/"
+ },
+ {
+  "handle": "UAEmediaoffice",
+  "name_ar": "مكتب الإمارات للإعلام",
+  "name_en": "UAE Media Office",
+  "country": "AE",
+  "city_ar": "أبوظبي",
+  "type": "media",
+  "level": "national",
+  "tags": [
+   "video",
+   "campaigns",
+   "infographic"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://u.ae/en/about-the-uae/digital-uae/digital-inclusion/uae-government-social-media-accounts"
+ },
+ {
+  "handle": "tdrauae",
+  "name_ar": "هيئة تنظيم الاتصالات والحكومة الرقمية",
+  "name_en": "Telecommunications and Digital Government Regulatory Authority (TDRA)",
+  "country": "AE",
+  "city_ar": "أبوظبي",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://u.ae/en/about-the-uae/digital-uae/digital-inclusion/uae-government-social-media-accounts"
+ },
+ {
+  "handle": "uaedgov",
+  "name_ar": "البوابة الرسمية لحكومة الإمارات",
+  "name_en": "UAE Government Portal (u.ae)",
+  "country": "AE",
+  "city_ar": "أبوظبي",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://u.ae/en/about-the-uae/digital-uae/digital-inclusion/uae-government-social-media-accounts"
+ },
+ {
+  "handle": "Abudhabi_tamm",
+  "name_ar": "تم - الخدمات الحكومية الرقمية أبوظبي",
+  "name_en": "Abu Dhabi Government Services (TAMM)",
+  "country": "AE",
+  "city_ar": "أبوظبي",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "motion",
+   "campaigns",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://u.ae/en/about-the-uae/digital-uae/digital-inclusion/uae-government-social-media-accounts"
+ },
+ {
+  "handle": "DigitalDubai",
+  "name_ar": "دبي الرقمية",
+  "name_en": "Digital Dubai",
+  "country": "AE",
+  "city_ar": "دبي",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "motion",
+   "3d",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://u.ae/en/about-the-uae/digital-uae/digital-inclusion/uae-government-social-media-accounts"
+ },
+ {
+  "handle": "Digitalajman",
+  "name_ar": "دائرة عجمان الرقمية",
+  "name_en": "Department of Digital Ajman",
+  "country": "AE",
+  "city_ar": "عجمان",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://u.ae/en/about-the-uae/digital-uae/digital-inclusion/uae-government-social-media-accounts"
+ },
+ {
+  "handle": "sharjahegov",
+  "name_ar": "دائرة الشارقة الرقمية",
+  "name_en": "Sharjah Digital Department",
+  "country": "AE",
+  "city_ar": "الشارقة",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://u.ae/en/about-the-uae/digital-uae/digital-inclusion/uae-government-social-media-accounts"
+ },
+ {
+  "handle": "rakegov",
+  "name_ar": "حكومة رأس الخيمة الإلكترونية",
+  "name_en": "RAK eGovernment",
+  "country": "AE",
+  "city_ar": "رأس الخيمة",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://u.ae/en/about-the-uae/digital-uae/digital-inclusion/uae-government-social-media-accounts"
+ },
+ {
+  "handle": "visitabudhabi",
+  "name_ar": "زوروا أبوظبي",
+  "name_en": "Visit Abu Dhabi",
+  "country": "AE",
+  "city_ar": "أبوظبي",
+  "type": "tourism",
+  "level": "regional",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://www.visitabudhabi.ae/en"
+ },
+ {
+  "handle": "dctabudhabi",
+  "name_ar": "دائرة الثقافة والسياحة - أبوظبي",
+  "name_en": "Department of Culture and Tourism - Abu Dhabi",
+  "country": "AE",
+  "city_ar": "أبوظبي",
+  "type": "tourism",
+  "level": "regional",
+  "tags": [
+   "campaigns",
+   "events",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://dct.gov.ae/en"
+ },
+ {
+  "handle": "DubaiCulture",
+  "name_ar": "هيئة الثقافة والفنون في دبي",
+  "name_en": "Dubai Culture & Arts Authority",
+  "country": "AE",
+  "city_ar": "دبي",
+  "type": "culture",
+  "level": "regional",
+  "tags": [
+   "events",
+   "photography",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.dubaiculture.gov.ae/en"
+ },
+ {
+  "handle": "MOTF",
+  "name_ar": "متحف المستقبل",
+  "name_en": "Museum of the Future",
+  "country": "AE",
+  "city_ar": "دبي",
+  "type": "culture",
+  "level": "regional",
+  "tags": [
+   "3d",
+   "motion",
+   "video",
+   "photography"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://www.museumofthefuture.ae/en"
+ },
+ {
+  "handle": "expocitydubai",
+  "name_ar": "مدينة إكسبو دبي",
+  "name_en": "Expo City Dubai",
+  "country": "AE",
+  "city_ar": "دبي",
+  "type": "other",
+  "level": "regional",
+  "tags": [
+   "events",
+   "photography",
+   "video",
+   "3d"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.expocitydubai.com/en/"
+ },
+ {
+  "handle": "moeiuae",
+  "name_ar": "وزارة الطاقة والبنية التحتية",
+  "name_en": "Ministry of Energy and Infrastructure",
+  "country": "AE",
+  "city_ar": "دبي",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.moei.gov.ae/en/home.aspx"
+ },
+ {
+  "handle": "uaemcy",
+  "name_ar": "وزارة الثقافة والشباب",
+  "name_en": "Ministry of Culture and Youth",
+  "country": "AE",
+  "city_ar": "دبي",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "events",
+   "illustration"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.moc.gov.ae/en/"
+ },
+ {
+  "handle": "Adek_tweet",
+  "name_ar": "دائرة التعليم والمعرفة - أبوظبي",
+  "name_en": "Abu Dhabi Department of Education and Knowledge (ADEK)",
+  "country": "AE",
+  "city_ar": "أبوظبي",
+  "type": "education",
+  "level": "regional",
+  "tags": [
+   "infographic",
+   "awareness",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.adek.gov.ae/en"
+ },
+ {
+  "handle": "DubaiPoliceHQ",
+  "name_ar": "شرطة دبي",
+  "name_en": "Dubai Police",
+  "country": "AE",
+  "city_ar": "دبي",
+  "type": "security",
+  "level": "regional",
+  "tags": [
+   "video",
+   "campaigns",
+   "awareness",
+   "motion"
+  ],
+  "stars": 5,
+  "confidence": "medium",
+  "source": "https://gulfnews.com/uae/crime/dubai-police-deny-reports-of-stabbing-of-4-israelis-1.98783850"
+ },
+ {
+  "handle": "ADPoliceHQ",
+  "name_ar": "شرطة أبوظبي",
+  "name_en": "Abu Dhabi Police",
+  "country": "AE",
+  "city_ar": "أبوظبي",
+  "type": "security",
+  "level": "regional",
+  "tags": [
+   "video",
+   "awareness",
+   "campaigns",
+   "motion"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://gulfnews.com/uae/abu-dhabi-police-confirms-readiness-to-handle-reports-urges-safe-driving-during-eid-1.500479988"
+ },
+ {
+  "handle": "albaladiya",
+  "name_ar": "وزارة البلدية",
+  "name_en": "Ministry of Municipality (Qatar)",
+  "country": "QA",
+  "city_ar": "الدوحة",
+  "type": "municipality",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "awareness",
+   "infographic",
+   "urban"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://al-sharq.com/article/15/06/2014/البلدية-الأولى-حكومياً-في-التفاعل-والتأثير-على-الشبكات-الإجتماعية"
+ },
+ {
+  "handle": "AshghalQatar",
+  "name_ar": "هيئة الأشغال العامة (أشغال)",
+  "name_en": "Public Works Authority (Ashghal)",
+  "country": "QA",
+  "city_ar": "الدوحة",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "urban",
+   "infographic",
+   "video",
+   "awareness"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.ashghal.gov.qa/en"
+ },
+ {
+  "handle": "visitqatar",
+  "name_ar": "زوروا قطر",
+  "name_en": "Visit Qatar",
+  "country": "QA",
+  "city_ar": "الدوحة",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://visitqatar.com/intl-en/home"
+ },
+ {
+  "handle": "GCOQatar",
+  "name_ar": "مكتب الاتصال الحكومي",
+  "name_en": "Government Communications Office (Qatar)",
+  "country": "QA",
+  "city_ar": "الدوحة",
+  "type": "media",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "video",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://www.ashghal.gov.qa/en"
+ },
+ {
+  "handle": "QNAEnglish",
+  "name_ar": "وكالة الأنباء القطرية",
+  "name_en": "Qatar News Agency (English)",
+  "country": "QA",
+  "city_ar": "الدوحة",
+  "type": "media",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.qna.org.qa/en/important-links"
+ },
+ {
+  "handle": "QatarRail",
+  "name_ar": "قطر للسكك الحديدية",
+  "name_en": "Qatar Rail",
+  "country": "QA",
+  "city_ar": "الدوحة",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "video",
+   "campaigns",
+   "3d"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://marhaba.qa/qatar-rail-appoints-eng-jassim-al-ansari-as-chief-executive-officer"
+ },
+ {
+  "handle": "kuwmun",
+  "name_ar": "بلدية الكويت",
+  "name_en": "Kuwait Municipality",
+  "country": "KW",
+  "city_ar": "مدينة الكويت",
+  "type": "municipality",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "campaigns",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.baladia.gov.kw/"
+ },
+ {
+  "handle": "tourismbh",
+  "name_ar": "هيئة البحرين للسياحة والمعارض",
+  "name_en": "Bahrain Tourism and Exhibitions Authority",
+  "country": "BH",
+  "city_ar": "المنامة",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "http://www.bahrain.com/"
+ },
+ {
+  "handle": "visitoman_vo",
+  "name_ar": "زوروا عُمان",
+  "name_en": "Visit Oman",
+  "country": "OM",
+  "city_ar": "مسقط",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.visitoman.om/"
+ },
+ {
+  "handle": "OmaniMOH",
+  "name_ar": "وزارة الصحة - سلطنة عمان",
+  "name_en": "Ministry of Health (Oman)",
+  "country": "OM",
+  "city_ar": "مسقط",
+  "type": "health",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.moh.gov.om/en/"
+ }
+]

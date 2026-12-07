@@ -1,0 +1,1918 @@
+[
+ {
+  "handle": "MOISaudiArabia",
+  "name_ar": "وزارة الداخلية",
+  "name_en": "Ministry of Interior",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "security",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "awareness",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/MOISaudiArabia (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "absher",
+  "name_ar": "أبشر",
+  "name_en": "Absher",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "motion",
+   "infographic"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/absher (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "SaudiMOH",
+  "name_ar": "وزارة الصحة",
+  "name_en": "Ministry of Health",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "health",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.moh.gov.sa"
+ },
+ {
+  "handle": "SehhatyApp",
+  "name_ar": "تطبيق صحتي",
+  "name_en": "Sehhaty",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "health",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://www.moh.gov.sa"
+ },
+ {
+  "handle": "moe_gov_sa",
+  "name_ar": "وزارة التعليم",
+  "name_en": "Ministry of Education",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "education",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/moe_gov_sa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MOCSaudi",
+  "name_ar": "وزارة الثقافة",
+  "name_en": "Ministry of Culture",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video",
+   "photography",
+   "events"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/MOCSaudi (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "media_ksa",
+  "name_ar": "وزارة الإعلام",
+  "name_en": "Ministry of Media",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "media",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/media_ksa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "mosgovsa",
+  "name_ar": "وزارة الرياضة",
+  "name_en": "Ministry of Sports",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "sports",
+  "level": "national",
+  "tags": [
+   "events",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/mosgovsa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MoEnergy_Saudi",
+  "name_ar": "وزارة الطاقة",
+  "name_en": "Ministry of Energy",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.moenergy.gov.sa"
+ },
+ {
+  "handle": "mofksa",
+  "name_ar": "وزارة المالية",
+  "name_en": "Ministry of Finance",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/mofksa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "SaudiMCI",
+  "name_ar": "وزارة التجارة",
+  "name_en": "Ministry of Commerce",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/SaudiMCI (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MLSD_SA",
+  "name_ar": "وزارة الموارد البشرية والتنمية الاجتماعية",
+  "name_en": "Ministry of Human Resources and Social Development",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/MLSD_SA (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "HajMinistry",
+  "name_ar": "وزارة الحج والعمرة",
+  "name_en": "Ministry of Hajj and Umrah",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video",
+   "motion"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/HajMinistry (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MyNusuk",
+  "name_ar": "نسك",
+  "name_en": "Nusuk",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video",
+   "motion"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/MyNusuk (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MojKsa",
+  "name_ar": "وزارة العدل",
+  "name_en": "Ministry of Justice",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.moj.gov.sa"
+ },
+ {
+  "handle": "MEWA_KSA",
+  "name_ar": "وزارة البيئة والمياه والزراعة",
+  "name_en": "Ministry of Environment, Water and Agriculture",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.mewa.gov.sa"
+ },
+ {
+  "handle": "McitGovSa",
+  "name_ar": "وزارة الاتصالات وتقنية المعلومات",
+  "name_en": "Ministry of Communications and Information Technology",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "motion",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/McitGovSa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "mimgov",
+  "name_ar": "وزارة الصناعة والثروة المعدنية",
+  "name_en": "Ministry of Industry and Mineral Resources",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/mimgov (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "ksamofa",
+  "name_ar": "وزارة الخارجية",
+  "name_en": "Ministry of Foreign Affairs",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "video"
+  ],
+  "stars": 2,
+  "confidence": "high",
+  "source": "https://x.com/ksamofa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "ksamofaen",
+  "name_ar": "وزارة الخارجية (الإنجليزية)",
+  "name_en": "Ministry of Foreign Affairs (English)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "video"
+  ],
+  "stars": 2,
+  "confidence": "high",
+  "source": "https://x.com/ksamofaen (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "SaudiHousing",
+  "name_ar": "وزارة الإسكان",
+  "name_en": "Ministry of Housing",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/SaudiHousing (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "saudimomrah",
+  "name_ar": "وزارة البلدية والإسكان",
+  "name_en": "Ministry of Municipalities and Housing",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/saudimomrah (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "saudimcs",
+  "name_ar": "وزارة الخدمة المدنية",
+  "name_en": "Ministry of Civil Service",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "infographic"
+  ],
+  "stars": 2,
+  "confidence": "high",
+  "source": "https://x.com/saudimcs (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "modgovksa",
+  "name_ar": "وزارة الدفاع",
+  "name_en": "Ministry of Defense",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "security",
+  "level": "national",
+  "tags": [
+   "video",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/modgovksa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "sanggovsa",
+  "name_ar": "الحرس الوطني",
+  "name_en": "Saudi Arabian National Guard",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "security",
+  "level": "national",
+  "tags": [
+   "video",
+   "photography",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/sanggovsa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "SaudiTourism",
+  "name_ar": "هيئة السياحة السعودية",
+  "name_en": "Saudi Tourism Authority",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video",
+   "photography",
+   "motion"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/SaudiTourism (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "VisitSaudi",
+  "name_ar": "زيارة السعودية",
+  "name_en": "Visit Saudi",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video",
+   "photography",
+   "reels"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://www.visitsaudi.com"
+ },
+ {
+  "handle": "sdaia_sa",
+  "name_ar": "الهيئة السعودية للبيانات والذكاء الاصطناعي",
+  "name_en": "Saudi Data and AI Authority (SDAIA)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "motion",
+   "3d",
+   "infographic"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/sdaia_sa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "DgaGovSa",
+  "name_ar": "هيئة الحكومة الرقمية",
+  "name_en": "Digital Government Authority",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "motion",
+   "infographic"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.dga.gov.sa"
+ },
+ {
+  "handle": "spagov",
+  "name_ar": "وكالة الأنباء السعودية",
+  "name_en": "Saudi Press Agency",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "media",
+  "level": "national",
+  "tags": [
+   "photography",
+   "infographic",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/spagov (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "saudicustoms",
+  "name_ar": "الجمارك السعودية",
+  "name_en": "Saudi Customs",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/saudicustoms (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "zatca_sa",
+  "name_ar": "هيئة الزكاة والضريبة والجمارك",
+  "name_en": "Zakat, Tax and Customs Authority",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://zatca.gov.sa"
+ },
+ {
+  "handle": "SPL_KSA_online",
+  "name_ar": "البريد السعودي سبل",
+  "name_en": "Saudi Post (SPL)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/SPL_KSA_online (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "eMoroor",
+  "name_ar": "المرور السعودي",
+  "name_en": "General Directorate of Traffic",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "security",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "humor"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/eMoroor (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "mediasrca",
+  "name_ar": "هيئة الهلال الأحمر السعودي",
+  "name_en": "Saudi Red Crescent Authority",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "health",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/mediasrca (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "Saudi_FDA",
+  "name_ar": "الهيئة العامة للغذاء والدواء",
+  "name_en": "Saudi Food and Drug Authority",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "health",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/Saudi_FDA (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "Stats_Saudi",
+  "name_ar": "الهيئة العامة للإحصاء",
+  "name_en": "General Authority for Statistics",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.stats.gov.sa"
+ },
+ {
+  "handle": "NCMKSA",
+  "name_ar": "المركز الوطني للأرصاد",
+  "name_en": "National Center for Meteorology",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://ncm.gov.sa"
+ },
+ {
+  "handle": "ncvcksa",
+  "name_ar": "المركز الوطني لتنمية الغطاء النباتي ومكافحة التصحر",
+  "name_en": "National Center for Vegetation Cover Development and Combating Desertification",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://ncvc.gov.sa"
+ },
+ {
+  "handle": "saudispace",
+  "name_ar": "الهيئة السعودية للفضاء",
+  "name_en": "Saudi Space Agency",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "3d",
+   "motion",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/saudispace (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "saudiexim",
+  "name_ar": "بنك التصدير والاستيراد السعودي",
+  "name_en": "Saudi Exim Bank",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://saudiexim.gov.sa"
+ },
+ {
+  "handle": "MonshaatSA",
+  "name_ar": "الهيئة العامة للمنشآت الصغيرة والمتوسطة (منشآت)",
+  "name_en": "Monshaat",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "infographic",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://monshaat.gov.sa"
+ },
+ {
+  "handle": "sdb_sa",
+  "name_ar": "بنك التنمية الاجتماعية",
+  "name_en": "Social Development Bank",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://sdb.gov.sa"
+ },
+ {
+  "handle": "REGA_KSA",
+  "name_ar": "الهيئة العامة للعقار",
+  "name_en": "Real Estate General Authority",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://rega.gov.sa"
+ },
+ {
+  "handle": "nwc_media",
+  "name_ar": "شركة المياه الوطنية",
+  "name_en": "National Water Company",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.nwc.com.sa"
+ },
+ {
+  "handle": "SARSaudiRailway",
+  "name_ar": "الخطوط الحديدية السعودية (سار)",
+  "name_en": "Saudi Arabia Railways (SAR)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video",
+   "photography"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/SARSaudiRailway (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "saudi_tga",
+  "name_ar": "الهيئة العامة للنقل",
+  "name_en": "Transport General Authority",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://tga.gov.sa"
+ },
+ {
+  "handle": "ksagaca",
+  "name_ar": "الهيئة العامة للطيران المدني",
+  "name_en": "General Authority of Civil Aviation",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/ksagaca (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "gcamsa",
+  "name_ar": "الهيئة العامة لتنظيم الإعلام",
+  "name_en": "General Authority of Media Regulation",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "media",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/gcamsa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "alcinema_sa",
+  "name_ar": "السينما السعودية",
+  "name_en": "Saudi Cinema (GCAM)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "media",
+  "level": "national",
+  "tags": [
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/alcinema_sa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "RCRCSA",
+  "name_ar": "الهيئة الملكية لمدينة الرياض",
+  "name_en": "Royal Commission for Riyadh City",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "urban",
+   "3d",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.rcrc.gov.sa"
+ },
+ {
+  "handle": "riyadh_bus",
+  "name_ar": "حافلات الرياض",
+  "name_en": "Riyadh Buses",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/riyadh_bus (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "RiyadhAir",
+  "name_ar": "طيران الرياض",
+  "name_en": "Riyadh Air",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video",
+   "3d",
+   "motion"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/RiyadhAir (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "Saudi_Airlines",
+  "name_ar": "الخطوط السعودية",
+  "name_en": "Saudia",
+  "country": "SA",
+  "city_ar": "جدة",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video",
+   "photography"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/Saudi_Airlines (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "flynas",
+  "name_ar": "طيران ناس",
+  "name_en": "flynas",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "humor",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/flynas (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "flyadeal",
+  "name_ar": "طيران أديل",
+  "name_en": "flyadeal",
+  "country": "SA",
+  "city_ar": "جدة",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "humor",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/flyadeal (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "SPL",
+  "name_ar": "دوري روشن السعودي",
+  "name_en": "Saudi Pro League",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "sports",
+  "level": "national",
+  "tags": [
+   "motion",
+   "video",
+   "photography",
+   "reels"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/SPL (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "SPL_EN",
+  "name_ar": "دوري روشن السعودي (الإنجليزية)",
+  "name_en": "Saudi Pro League (English)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "sports",
+  "level": "national",
+  "tags": [
+   "motion",
+   "video",
+   "photography",
+   "reels"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/SPL_EN (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "saudiFF",
+  "name_ar": "الاتحاد السعودي لكرة القدم",
+  "name_en": "Saudi Arabian Football Federation",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "sports",
+  "level": "national",
+  "tags": [
+   "video",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/saudiFF (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "EWC_EN",
+  "name_ar": "كأس العالم للرياضات الإلكترونية",
+  "name_en": "Esports World Cup",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "sports",
+  "level": "national",
+  "tags": [
+   "motion",
+   "3d",
+   "video",
+   "events"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/EWC_EN (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "EWC_AR",
+  "name_ar": "كأس العالم للرياضات الإلكترونية (العربية)",
+  "name_en": "Esports World Cup (Arabic)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "sports",
+  "level": "national",
+  "tags": [
+   "motion",
+   "3d",
+   "video",
+   "events"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/EWC_AR (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "SAFCSP",
+  "name_ar": "الاتحاد السعودي للأمن السيبراني والبرمجة والدرون",
+  "name_en": "Saudi Federation for Cybersecurity, Programming and Drones",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "sports",
+  "level": "national",
+  "tags": [
+   "video",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/SAFCSP (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "KAUST_News",
+  "name_ar": "جامعة الملك عبدالله للعلوم والتقنية",
+  "name_en": "KAUST",
+  "country": "SA",
+  "city_ar": "جدة",
+  "type": "education",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.kaust.edu.sa"
+ },
+ {
+  "handle": "KSGAFAL",
+  "name_ar": "مجمع الملك سلمان العالمي للغة العربية",
+  "name_en": "King Salman Global Academy for Arabic Language",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "motion",
+   "illustration",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/KSGAFAL (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "Ithra",
+  "name_ar": "مركز إثراء",
+  "name_en": "Ithra (King Abdulaziz Center for World Culture)",
+  "country": "SA",
+  "city_ar": "الظهران",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video",
+   "photography",
+   "events"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/Ithra (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MiskKSA",
+  "name_ar": "مؤسسة مسك",
+  "name_en": "Misk Foundation",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "video",
+   "events"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/MiskKSA (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MOC_Music",
+  "name_ar": "هيئة الموسيقى",
+  "name_en": "Music Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "video",
+   "motion",
+   "events"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/MOC_Music (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "mocliterature",
+  "name_ar": "هيئة الأدب والنشر والترجمة",
+  "name_en": "Literature, Publishing and Translation Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "illustration",
+   "campaigns",
+   "events"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/mocliterature (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "Fashionmoc",
+  "name_ar": "هيئة الأزياء",
+  "name_en": "Fashion Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/Fashionmoc (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "FilmMOC",
+  "name_ar": "هيئة الأفلام",
+  "name_en": "Film Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "video",
+   "photography",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/FilmMOC (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MOCVisualArts",
+  "name_ar": "هيئة الفنون البصرية",
+  "name_en": "Visual Arts Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "photography",
+   "illustration",
+   "events"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/MOCVisualArts (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MOCMuseums",
+  "name_ar": "هيئة المتاحف",
+  "name_en": "Museums Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "illustration"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/MOCMuseums (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MOCPerformArt",
+  "name_ar": "هيئة المسرح والفنون الأدائية",
+  "name_en": "Theater and Performing Arts Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "video",
+   "events",
+   "photography"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/MOCPerformArt (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MOCCulinary",
+  "name_ar": "هيئة فنون الطهي",
+  "name_en": "Culinary Arts Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "reels"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/MOCCulinary (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "ArchMOC",
+  "name_ar": "هيئة فنون العمارة والتصميم",
+  "name_en": "Architecture and Design Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "3d",
+   "urban",
+   "illustration",
+   "photography"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/ArchMOC (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MOCHeritage",
+  "name_ar": "هيئة التراث",
+  "name_en": "Heritage Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "illustration"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/MOCHeritage (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MOCLibraries",
+  "name_ar": "هيئة المكتبات",
+  "name_en": "Libraries Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "illustration",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/MOCLibraries (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "KFNLGOV",
+  "name_ar": "مكتبة الملك فهد الوطنية",
+  "name_en": "King Fahd National Library",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "illustration"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/KFNLGOV (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "KAPLibrary",
+  "name_ar": "مكتبة الملك عبدالعزيز العامة",
+  "name_en": "King Abdulaziz Public Library",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/KAPLibrary (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "KSRelief",
+  "name_ar": "مركز الملك سلمان للإغاثة والأعمال الإنسانية",
+  "name_en": "KSrelief",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "video",
+   "photography",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.ksrelief.org"
+ },
+ {
+  "handle": "SAFoundingDay",
+  "name_ar": "يوم التأسيس",
+  "name_en": "Saudi Founding Day",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "illustration",
+   "campaigns",
+   "motion"
+  ],
+  "stars": 5,
+  "confidence": "medium",
+  "source": "https://x.com/SAFoundingDay (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "SaudiFlagDay",
+  "name_ar": "يوم العلم",
+  "name_en": "Saudi Flag Day",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/SaudiFlagDay (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "NEC_Saudi",
+  "name_ar": "المركز الوطني للفعاليات",
+  "name_en": "National Events Center",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "events",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/NEC_Saudi (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "ncecksa",
+  "name_ar": "المركز الوطني للتنافسية",
+  "name_en": "National Competitiveness Center",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "infographic"
+  ],
+  "stars": 2,
+  "confidence": "medium",
+  "source": "https://ncec.gov.sa"
+ },
+ {
+  "handle": "RDIA",
+  "name_ar": "هيئة تطوير البحث والتطوير والابتكار",
+  "name_en": "Research, Development and Innovation Authority",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "motion",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/RDIA (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "NCA_KSA",
+  "name_ar": "الهيئة الوطنية للأمن السيبراني",
+  "name_en": "National Cybersecurity Authority",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "motion",
+   "infographic",
+   "awareness"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/NCA_KSA (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "CITC_SA",
+  "name_ar": "هيئة الاتصالات والفضاء والتقنية",
+  "name_en": "Communications, Space and Technology Commission",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/CITC_SA (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "sasogov",
+  "name_ar": "الهيئة السعودية للمواصفات والمقاييس والجودة",
+  "name_en": "SASO",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/sasogov (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "saudicma",
+  "name_ar": "هيئة السوق المالية",
+  "name_en": "Capital Market Authority",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/saudicma (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "Tadawul",
+  "name_ar": "السوق المالية السعودية (تداول)",
+  "name_en": "Saudi Exchange (Tadawul)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/Tadawul (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "samacares",
+  "name_ar": "البنك المركزي السعودي",
+  "name_en": "Saudi Central Bank (SAMA)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/samacares (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "PIF_en",
+  "name_ar": "صندوق الاستثمارات العامة",
+  "name_en": "Public Investment Fund",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "video",
+   "motion"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/PIF_en (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "pifsaudi",
+  "name_ar": "صندوق الاستثمارات العامة (العربية)",
+  "name_en": "Public Investment Fund (Arabic)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "video",
+   "motion"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/pifsaudi (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "nazaha_gov_sa",
+  "name_ar": "هيئة الرقابة ومكافحة الفساد (نزاهة)",
+  "name_en": "Oversight and Anti-Corruption Authority (Nazaha)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/nazaha_gov_sa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "gab_gov_sa",
+  "name_ar": "الديوان العام للمحاسبة",
+  "name_en": "General Court of Audit",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic"
+  ],
+  "stars": 2,
+  "confidence": "high",
+  "source": "https://x.com/gab_gov_sa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "Mokafha_SA",
+  "name_ar": "المديرية العامة لمكافحة المخدرات",
+  "name_en": "General Directorate of Narcotics Control",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "security",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/Mokafha_SA (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "pss_en",
+  "name_ar": "رئاسة أمن الدولة",
+  "name_en": "Presidency of State Security",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "security",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/pss_en (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "SchsOrg",
+  "name_ar": "الهيئة السعودية للتخصصات الصحية",
+  "name_en": "Saudi Commission for Health Specialties",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "health",
+  "level": "national",
+  "tags": [
+   "infographic"
+  ],
+  "stars": 2,
+  "confidence": "high",
+  "source": "https://x.com/SchsOrg (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "NELC_SA",
+  "name_ar": "المركز الوطني للتعليم الإلكتروني",
+  "name_en": "National E-Learning Center",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "education",
+  "level": "national",
+  "tags": [
+   "infographic"
+  ],
+  "stars": 2,
+  "confidence": "high",
+  "source": "https://x.com/NELC_SA (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "TuwaiqAcademy",
+  "name_ar": "أكاديمية طويق",
+  "name_en": "Tuwaiq Academy",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "education",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "motion"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/TuwaiqAcademy (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "awqaf_ksa",
+  "name_ar": "الهيئة العامة للأوقاف",
+  "name_en": "General Authority for Awqaf",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://awqaf.gov.sa"
+ },
+ {
+  "handle": "AwqafCare",
+  "name_ar": "الهيئة العامة للأوقاف (خدمة العملاء)",
+  "name_en": "General Authority for Awqaf (Care)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic"
+  ],
+  "stars": 2,
+  "confidence": "medium",
+  "source": "https://awqaf.gov.sa"
+ },
+ {
+  "handle": "aliftasa",
+  "name_ar": "اللجنة الدائمة للبحوث العلمية والإفتاء",
+  "name_en": "Permanent Committee for Scholarly Research and Ifta",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "infographic"
+  ],
+  "stars": 2,
+  "confidence": "high",
+  "source": "https://x.com/aliftasa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "modon_care",
+  "name_ar": "الهيئة السعودية للمدن الصناعية ومناطق التقنية (مدن)",
+  "name_en": "MODON",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/modon_care (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "Expo2030Riyadh",
+  "name_ar": "إكسبو 2030 الرياض",
+  "name_en": "Expo 2030 Riyadh",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "3d",
+   "motion",
+   "video"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/Expo2030Riyadh (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "RyBookFair",
+  "name_ar": "معرض الرياض الدولي للكتاب",
+  "name_en": "Riyadh International Book Fair",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "illustration",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/RyBookFair (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "citizenaccount",
+  "name_ar": "برنامج حساب المواطن",
+  "name_en": "Citizen Account Program",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/citizenaccount (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "Ehsansa",
+  "name_ar": "منصة إحسان",
+  "name_en": "Ehsan Platform",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "motion"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/Ehsansa (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "TawakkalnaApp",
+  "name_ar": "تطبيق توكلنا",
+  "name_en": "Tawakkalna",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "motion",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/TawakkalnaApp (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "HUMAINAI",
+  "name_ar": "هيوماين",
+  "name_en": "HUMAIN",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "motion",
+   "3d"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/HUMAINAI (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "KingSalmanPark",
+  "name_ar": "حديقة الملك سلمان",
+  "name_en": "King Salman Park",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "urban",
+   "3d",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/KingSalmanPark (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "Raedprogram",
+  "name_ar": "برنامج رائد",
+  "name_en": "Raed Program",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "infographic"
+  ],
+  "stars": 2,
+  "confidence": "medium",
+  "source": "https://x.com/Raedprogram (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "saudiignite",
+  "name_ar": "برنامج إشعال",
+  "name_en": "Saudi Ignite",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "economy",
+  "level": "national",
+  "tags": [
+   "campaigns"
+  ],
+  "stars": 2,
+  "confidence": "medium",
+  "source": "https://x.com/saudiignite (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "kscdr",
+  "name_ar": "مركز الأمير سلمان لأبحاث الإعاقة",
+  "name_en": "Prince Salman Center for Disability Research",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "awareness"
+  ],
+  "stars": 2,
+  "confidence": "medium",
+  "source": "https://x.com/kscdr (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "KSIA",
+  "name_ar": "مطار الملك سلمان الدولي",
+  "name_en": "King Salman International Airport",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "3d",
+   "urban",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/KSIA (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "MWLOrg",
+  "name_ar": "رابطة العالم الإسلامي",
+  "name_en": "Muslim World League",
+  "country": "SA",
+  "city_ar": "مكة المكرمة",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "video",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/MWLOrg (Wikidata P2002 Twitter username)"
+ },
+ {
+  "handle": "saudi_Cycling",
+  "name_ar": "الاتحاد السعودي للدراجات",
+  "name_en": "Saudi Cycling Federation",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "sports",
+  "level": "national",
+  "tags": [
+   "video",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/saudi_Cycling (Wikidata P2002 Twitter username)"
+ }
+]

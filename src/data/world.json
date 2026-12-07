@@ -1,0 +1,1731 @@
+[
+ {
+  "handle": "GAMtweets",
+  "name_ar": "أمانة عمّان الكبرى",
+  "name_en": "Greater Amman Municipality",
+  "country": "JO",
+  "city_ar": "عمّان",
+  "region": "arab",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "awareness",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://jordantimes.com/news/local/120000-social-media-users-interacted-gam-during-snowstorm"
+ },
+ {
+  "handle": "VisitEgypt",
+  "name_ar": "زيارة مصر (الموقع الرسمي للسياحة)",
+  "name_en": "Visit Egypt",
+  "country": "EG",
+  "city_ar": "القاهرة",
+  "region": "arab",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://owntweet.com/VisitEgypt",
+  "note": "handle from memory, not confirmed against official site"
+ },
+ {
+  "handle": "VisitJordan",
+  "name_ar": "هيئة تنشيط السياحة الأردنية",
+  "name_en": "Visit Jordan (Jordan Tourism Board)",
+  "country": "JO",
+  "city_ar": "عمّان",
+  "region": "arab",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/VisitJordan",
+  "note": "handle from memory, not confirmed against official site"
+ },
+ {
+  "handle": "VisitMorocco",
+  "name_ar": "المكتب الوطني المغربي للسياحة",
+  "name_en": "Visit Morocco (ONMT)",
+  "country": "MA",
+  "city_ar": "الرباط",
+  "region": "arab",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/VisitMorocco",
+  "note": "handle from memory, not confirmed against official site"
+ },
+ {
+  "handle": "nycgov",
+  "name_ar": "مدينة نيويورك (الحكومة الرسمية)",
+  "name_en": "City of New York",
+  "country": "US",
+  "city_ar": "نيويورك",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "campaigns",
+   "infographic"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/nycgov"
+ },
+ {
+  "handle": "NYCMayor",
+  "name_ar": "مكتب عمدة نيويورك",
+  "name_en": "Mayor of New York City",
+  "country": "US",
+  "city_ar": "نيويورك",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/NYCMayor"
+ },
+ {
+  "handle": "NYC_DOT",
+  "name_ar": "إدارة النقل في نيويورك",
+  "name_en": "NYC Department of Transportation",
+  "country": "US",
+  "city_ar": "نيويورك",
+  "region": "americas",
+  "type": "transport",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "infographic",
+   "humor"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/NYC_DOT"
+ },
+ {
+  "handle": "NYCParks",
+  "name_ar": "إدارة المتنزهات في نيويورك",
+  "name_en": "NYC Parks",
+  "country": "US",
+  "city_ar": "نيويورك",
+  "region": "americas",
+  "type": "environment",
+  "level": "city",
+  "tags": [
+   "photography",
+   "events",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/NYCParks"
+ },
+ {
+  "handle": "NYCSanitation",
+  "name_ar": "إدارة النظافة في نيويورك",
+  "name_en": "NYC Department of Sanitation",
+  "country": "US",
+  "city_ar": "نيويورك",
+  "region": "americas",
+  "type": "environment",
+  "level": "city",
+  "tags": [
+   "humor",
+   "awareness",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/NYCSanitation"
+ },
+ {
+  "handle": "NYCEM",
+  "name_ar": "إدارة الطوارئ في نيويورك",
+  "name_en": "NYC Emergency Management",
+  "country": "US",
+  "city_ar": "نيويورك",
+  "region": "americas",
+  "type": "security",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/NYCEM"
+ },
+ {
+  "handle": "NYPDnews",
+  "name_ar": "شرطة نيويورك",
+  "name_en": "NYPD News",
+  "country": "US",
+  "city_ar": "نيويورك",
+  "region": "americas",
+  "type": "security",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/NYPDnews"
+ },
+ {
+  "handle": "MTA",
+  "name_ar": "هيئة النقل الحضري في نيويورك",
+  "name_en": "Metropolitan Transportation Authority",
+  "country": "US",
+  "city_ar": "نيويورك",
+  "region": "americas",
+  "type": "transport",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "video",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/MTA"
+ },
+ {
+  "handle": "nycgo",
+  "name_ar": "السياحة في نيويورك",
+  "name_en": "NYC Tourism + Conventions",
+  "country": "US",
+  "city_ar": "نيويورك",
+  "region": "americas",
+  "type": "tourism",
+  "level": "city",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/nycgo"
+ },
+ {
+  "handle": "MayorofLondon",
+  "name_ar": "عمدة لندن",
+  "name_en": "Mayor of London",
+  "country": "GB",
+  "city_ar": "لندن",
+  "region": "europe",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "video",
+   "awareness"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/MayorofLondon"
+ },
+ {
+  "handle": "TfL",
+  "name_ar": "هيئة النقل في لندن",
+  "name_en": "Transport for London",
+  "country": "GB",
+  "city_ar": "لندن",
+  "region": "europe",
+  "type": "transport",
+  "level": "city",
+  "tags": [
+   "infographic",
+   "awareness",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/TfL"
+ },
+ {
+  "handle": "LondonFire",
+  "name_ar": "إطفاء لندن",
+  "name_en": "London Fire Brigade",
+  "country": "GB",
+  "city_ar": "لندن",
+  "region": "europe",
+  "type": "security",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "video",
+   "humor"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/LondonFire"
+ },
+ {
+  "handle": "metpoliceuk",
+  "name_ar": "شرطة العاصمة لندن",
+  "name_en": "Metropolitan Police Service",
+  "country": "GB",
+  "city_ar": "لندن",
+  "region": "europe",
+  "type": "security",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/metpoliceuk"
+ },
+ {
+  "handle": "VisitLondon",
+  "name_ar": "زيارة لندن",
+  "name_en": "Visit London",
+  "country": "GB",
+  "city_ar": "لندن",
+  "region": "europe",
+  "type": "tourism",
+  "level": "city",
+  "tags": [
+   "photography",
+   "campaigns",
+   "events"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/VisitLondon"
+ },
+ {
+  "handle": "Paris",
+  "name_ar": "مدينة باريس",
+  "name_en": "Ville de Paris",
+  "country": "FR",
+  "city_ar": "باريس",
+  "region": "europe",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "photography",
+   "campaigns",
+   "events",
+   "urban"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/Paris"
+ },
+ {
+  "handle": "RATPgroup",
+  "name_ar": "مجموعة النقل الباريسي",
+  "name_en": "RATP Group",
+  "country": "FR",
+  "city_ar": "باريس",
+  "region": "europe",
+  "type": "transport",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "illustration"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/RATPgroup"
+ },
+ {
+  "handle": "bcn_ajuntament",
+  "name_ar": "بلدية برشلونة",
+  "name_en": "Ajuntament de Barcelona",
+  "country": "ES",
+  "city_ar": "برشلونة",
+  "region": "europe",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban",
+   "campaigns",
+   "illustration"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/bcn_ajuntament"
+ },
+ {
+  "handle": "Iamsterdam",
+  "name_ar": "آي أمستردام",
+  "name_en": "Iamsterdam",
+  "country": "NL",
+  "city_ar": "أمستردام",
+  "region": "europe",
+  "type": "tourism",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "photography",
+   "urban"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/Iamsterdam"
+ },
+ {
+  "handle": "visitberlin",
+  "name_ar": "زيارة برلين",
+  "name_en": "visitBerlin",
+  "country": "DE",
+  "city_ar": "برلين",
+  "region": "europe",
+  "type": "tourism",
+  "level": "city",
+  "tags": [
+   "photography",
+   "events",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/visitberlin"
+ },
+ {
+  "handle": "Stadt_Wien",
+  "name_ar": "مدينة فيينا",
+  "name_en": "Stadt Wien",
+  "country": "AT",
+  "city_ar": "فيينا",
+  "region": "europe",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "illustration",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/Stadt_Wien"
+ },
+ {
+  "handle": "VisitCopenhagen",
+  "name_ar": "زيارة كوبنهاغن",
+  "name_en": "Wonderful Copenhagen",
+  "country": "DK",
+  "city_ar": "كوبنهاغن",
+  "region": "europe",
+  "type": "tourism",
+  "level": "city",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/VisitCopenhagen"
+ },
+ {
+  "handle": "MADRID",
+  "name_ar": "مدينة مدريد",
+  "name_en": "Ayuntamiento de Madrid",
+  "country": "ES",
+  "city_ar": "مدريد",
+  "region": "europe",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "events",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/MADRID"
+ },
+ {
+  "handle": "cmlisboa",
+  "name_ar": "بلدية لشبونة",
+  "name_en": "Câmara Municipal de Lisboa",
+  "country": "PT",
+  "city_ar": "لشبونة",
+  "region": "europe",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "photography",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/cmlisboa"
+ },
+ {
+  "handle": "Roma",
+  "name_ar": "روما عاصمة",
+  "name_en": "Roma Capitale",
+  "country": "IT",
+  "city_ar": "روما",
+  "region": "europe",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "photography",
+   "events",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/Roma"
+ },
+ {
+  "handle": "tocho_koho",
+  "name_ar": "حكومة طوكيو الحضرية",
+  "name_en": "Tokyo Metropolitan Government",
+  "country": "JP",
+  "city_ar": "طوكيو",
+  "region": "asia",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "illustration",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/tocho_koho"
+ },
+ {
+  "handle": "gotokyo_en",
+  "name_ar": "اذهب إلى طوكيو",
+  "name_en": "GO TOKYO",
+  "country": "JP",
+  "city_ar": "طوكيو",
+  "region": "asia",
+  "type": "tourism",
+  "level": "city",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/gotokyo_en"
+ },
+ {
+  "handle": "govsg",
+  "name_ar": "حكومة سنغافورة",
+  "name_en": "Singapore Government (gov.sg)",
+  "country": "SG",
+  "city_ar": "سنغافورة",
+  "region": "asia",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness",
+   "motion",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/govsg"
+ },
+ {
+  "handle": "URAsingapore",
+  "name_ar": "هيئة إعادة التطوير الحضري في سنغافورة",
+  "name_en": "Urban Redevelopment Authority",
+  "country": "SG",
+  "city_ar": "سنغافورة",
+  "region": "asia",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "urban",
+   "infographic",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/URAsingapore"
+ },
+ {
+  "handle": "LTAsg",
+  "name_ar": "هيئة النقل البري في سنغافورة",
+  "name_en": "Land Transport Authority",
+  "country": "SG",
+  "city_ar": "سنغافورة",
+  "region": "asia",
+  "type": "transport",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/LTAsg"
+ },
+ {
+  "handle": "NParksSG",
+  "name_ar": "هيئة المتنزهات الوطنية في سنغافورة",
+  "name_en": "National Parks Board Singapore",
+  "country": "SG",
+  "city_ar": "سنغافورة",
+  "region": "asia",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "awareness"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/NParksSG"
+ },
+ {
+  "handle": "PUBsingapore",
+  "name_ar": "هيئة المياه الوطنية في سنغافورة",
+  "name_en": "PUB Singapore",
+  "country": "SG",
+  "city_ar": "سنغافورة",
+  "region": "asia",
+  "type": "authority",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/PUBsingapore"
+ },
+ {
+  "handle": "SingaporePolice",
+  "name_ar": "شرطة سنغافورة",
+  "name_en": "Singapore Police Force",
+  "country": "SG",
+  "city_ar": "سنغافورة",
+  "region": "asia",
+  "type": "security",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/SingaporePolice"
+ },
+ {
+  "handle": "VisitSingapore",
+  "name_ar": "زيارة سنغافورة",
+  "name_en": "Visit Singapore",
+  "country": "SG",
+  "city_ar": "سنغافورة",
+  "region": "asia",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/VisitSingapore"
+ },
+ {
+  "handle": "HKGov",
+  "name_ar": "حكومة هونغ كونغ",
+  "name_en": "Hong Kong SAR Government",
+  "country": "HK",
+  "city_ar": "هونغ كونغ",
+  "region": "asia",
+  "type": "ministry",
+  "level": "regional",
+  "tags": [
+   "awareness",
+   "infographic",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/HKGov"
+ },
+ {
+  "handle": "cityofsydney",
+  "name_ar": "مدينة سيدني",
+  "name_en": "City of Sydney",
+  "country": "AU",
+  "city_ar": "سيدني",
+  "region": "oceania",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "events",
+   "urban",
+   "photography"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/cityofsydney"
+ },
+ {
+  "handle": "CityofMelbourne",
+  "name_ar": "مدينة ملبورن",
+  "name_en": "City of Melbourne",
+  "country": "AU",
+  "city_ar": "ملبورن",
+  "region": "oceania",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "events",
+   "urban",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/CityofMelbourne"
+ },
+ {
+  "handle": "aklcouncil",
+  "name_ar": "مجلس أوكلاند",
+  "name_en": "Auckland Council",
+  "country": "NZ",
+  "city_ar": "أوكلاند",
+  "region": "oceania",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "photography",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/aklcouncil"
+ },
+ {
+  "handle": "TfNSW",
+  "name_ar": "هيئة النقل في نيو ساوث ويلز",
+  "name_en": "Transport for NSW",
+  "country": "AU",
+  "city_ar": "سيدني",
+  "region": "oceania",
+  "type": "transport",
+  "level": "regional",
+  "tags": [
+   "awareness",
+   "campaigns",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/TfNSW"
+ },
+ {
+  "handle": "cityoftoronto",
+  "name_ar": "مدينة تورنتو",
+  "name_en": "City of Toronto",
+  "country": "CA",
+  "city_ar": "تورنتو",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "campaigns",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/cityoftoronto"
+ },
+ {
+  "handle": "MTL_Ville",
+  "name_ar": "مدينة مونتريال",
+  "name_en": "Ville de Montréal",
+  "country": "CA",
+  "city_ar": "مونتريال",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban",
+   "campaigns",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/MTL_Ville"
+ },
+ {
+  "handle": "CityofVancouver",
+  "name_ar": "مدينة فانكوفر",
+  "name_en": "City of Vancouver",
+  "country": "CA",
+  "city_ar": "فانكوفر",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban",
+   "awareness",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/CityofVancouver"
+ },
+ {
+  "handle": "chicity",
+  "name_ar": "مدينة شيكاغو",
+  "name_en": "City of Chicago",
+  "country": "US",
+  "city_ar": "شيكاغو",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "events",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/chicity"
+ },
+ {
+  "handle": "CTA",
+  "name_ar": "هيئة النقل في شيكاغو",
+  "name_en": "Chicago Transit Authority",
+  "country": "US",
+  "city_ar": "شيكاغو",
+  "region": "americas",
+  "type": "transport",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "humor",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/CTA"
+ },
+ {
+  "handle": "LACity",
+  "name_ar": "مدينة لوس أنجلوس",
+  "name_en": "City of Los Angeles",
+  "country": "US",
+  "city_ar": "لوس أنجلوس",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "campaigns",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/LACity"
+ },
+ {
+  "handle": "metrolosangeles",
+  "name_ar": "مترو لوس أنجلوس",
+  "name_en": "LA Metro",
+  "country": "US",
+  "city_ar": "لوس أنجلوس",
+  "region": "americas",
+  "type": "transport",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "illustration",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/metrolosangeles"
+ },
+ {
+  "handle": "sfgov",
+  "name_ar": "مدينة سان فرانسيسكو",
+  "name_en": "City and County of San Francisco",
+  "country": "US",
+  "city_ar": "سان فرانسيسكو",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "campaigns",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/sfgov"
+ },
+ {
+  "handle": "SFMTA_Muni",
+  "name_ar": "هيئة النقل في سان فرانسيسكو",
+  "name_en": "SFMTA Muni",
+  "country": "US",
+  "city_ar": "سان فرانسيسكو",
+  "region": "americas",
+  "type": "transport",
+  "level": "city",
+  "tags": [
+   "humor",
+   "awareness",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/SFMTA_Muni"
+ },
+ {
+  "handle": "CityofBoston",
+  "name_ar": "مدينة بوسطن",
+  "name_en": "City of Boston",
+  "country": "US",
+  "city_ar": "بوسطن",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "events",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/CityofBoston"
+ },
+ {
+  "handle": "MBTA",
+  "name_ar": "هيئة النقل في بوسطن",
+  "name_en": "MBTA",
+  "country": "US",
+  "city_ar": "بوسطن",
+  "region": "americas",
+  "type": "transport",
+  "level": "city",
+  "tags": [
+   "humor",
+   "awareness",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/MBTA"
+ },
+ {
+  "handle": "cityofseattle",
+  "name_ar": "مدينة سياتل",
+  "name_en": "City of Seattle",
+  "country": "US",
+  "city_ar": "سياتل",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "campaigns",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/cityofseattle"
+ },
+ {
+  "handle": "austintexasgov",
+  "name_ar": "مدينة أوستن",
+  "name_en": "City of Austin",
+  "country": "US",
+  "city_ar": "أوستن",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "events",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/austintexasgov"
+ },
+ {
+  "handle": "GobCDMX",
+  "name_ar": "حكومة مدينة مكسيكو",
+  "name_en": "Gobierno de la Ciudad de México",
+  "country": "MX",
+  "city_ar": "مكسيكو سيتي",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "awareness",
+   "illustration"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/GobCDMX"
+ },
+ {
+  "handle": "AlcaldiaBogota",
+  "name_ar": "بلدية بوغوتا",
+  "name_en": "Alcaldía de Bogotá",
+  "country": "CO",
+  "city_ar": "بوغوتا",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "awareness",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/AlcaldiaBogota"
+ },
+ {
+  "handle": "Alcaldiademed",
+  "name_ar": "بلدية ميديين",
+  "name_en": "Alcaldía de Medellín",
+  "country": "CO",
+  "city_ar": "ميديين",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban",
+   "campaigns",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/Alcaldiademed"
+ },
+ {
+  "handle": "prefsp",
+  "name_ar": "بلدية ساو باولو",
+  "name_en": "Prefeitura de São Paulo",
+  "country": "BR",
+  "city_ar": "ساو باولو",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "awareness",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/prefsp"
+ },
+ {
+  "handle": "GCBA",
+  "name_ar": "حكومة مدينة بوينس آيرس",
+  "name_en": "Gobierno de la Ciudad de Buenos Aires",
+  "country": "AR",
+  "city_ar": "بوينس آيرس",
+  "region": "americas",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "campaigns",
+   "awareness",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/GCBA"
+ },
+ {
+  "handle": "CityofCT",
+  "name_ar": "مدينة كيب تاون",
+  "name_en": "City of Cape Town",
+  "country": "ZA",
+  "city_ar": "كيب تاون",
+  "region": "africa",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/CityofCT"
+ },
+ {
+  "handle": "NASA",
+  "name_ar": "ناسا",
+  "name_en": "NASA",
+  "country": "US",
+  "city_ar": "واشنطن",
+  "region": "americas",
+  "type": "space",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "3d",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/NASA"
+ },
+ {
+  "handle": "NASAWebb",
+  "name_ar": "تلسكوب ناسا ويب",
+  "name_en": "NASA Webb Telescope",
+  "country": "US",
+  "city_ar": "غرينبيلت",
+  "region": "americas",
+  "type": "space",
+  "level": "national",
+  "tags": [
+   "photography",
+   "infographic",
+   "video"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/NASAWebb"
+ },
+ {
+  "handle": "NASAHubble",
+  "name_ar": "تلسكوب هابل",
+  "name_en": "NASA Hubble",
+  "country": "US",
+  "city_ar": "غرينبيلت",
+  "region": "americas",
+  "type": "space",
+  "level": "national",
+  "tags": [
+   "photography",
+   "infographic",
+   "video"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/NASAHubble"
+ },
+ {
+  "handle": "NASAEarth",
+  "name_ar": "ناسا الأرض",
+  "name_en": "NASA Earth",
+  "country": "US",
+  "city_ar": "واشنطن",
+  "region": "americas",
+  "type": "science",
+  "level": "national",
+  "tags": [
+   "photography",
+   "motion",
+   "video"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/NASAEarth"
+ },
+ {
+  "handle": "NASAJPL",
+  "name_ar": "مختبر الدفع النفاث",
+  "name_en": "NASA JPL",
+  "country": "US",
+  "city_ar": "باسادينا",
+  "region": "americas",
+  "type": "space",
+  "level": "national",
+  "tags": [
+   "3d",
+   "video",
+   "photography"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/NASAJPL"
+ },
+ {
+  "handle": "Space_Station",
+  "name_ar": "محطة الفضاء الدولية",
+  "name_en": "International Space Station",
+  "country": "US",
+  "city_ar": "هيوستن",
+  "region": "americas",
+  "type": "space",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/Space_Station"
+ },
+ {
+  "handle": "esa",
+  "name_ar": "وكالة الفضاء الأوروبية",
+  "name_en": "European Space Agency",
+  "country": "FR",
+  "city_ar": "باريس",
+  "region": "europe",
+  "type": "space",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "3d",
+   "infographic"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/esa"
+ },
+ {
+  "handle": "ESA_EO",
+  "name_ar": "مراقبة الأرض - وكالة الفضاء الأوروبية",
+  "name_en": "ESA Earth Observation",
+  "country": "FR",
+  "city_ar": "باريس",
+  "region": "europe",
+  "type": "space",
+  "level": "national",
+  "tags": [
+   "photography",
+   "motion",
+   "infographic"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/ESA_EO"
+ },
+ {
+  "handle": "CERN",
+  "name_ar": "سيرن",
+  "name_en": "CERN",
+  "country": "CH",
+  "city_ar": "جنيف",
+  "region": "europe",
+  "type": "science",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "video",
+   "3d"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/CERN"
+ },
+ {
+  "handle": "NatlParkService",
+  "name_ar": "دائرة المتنزهات الوطنية الأمريكية",
+  "name_en": "US National Park Service",
+  "country": "US",
+  "city_ar": "واشنطن",
+  "region": "americas",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/NatlParkService"
+ },
+ {
+  "handle": "Interior",
+  "name_ar": "وزارة الداخلية الأمريكية (الموارد الطبيعية)",
+  "name_en": "US Department of the Interior",
+  "country": "US",
+  "city_ar": "واشنطن",
+  "region": "americas",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/Interior"
+ },
+ {
+  "handle": "NOAA",
+  "name_ar": "الإدارة الوطنية للمحيطات والغلاف الجوي",
+  "name_en": "NOAA",
+  "country": "US",
+  "city_ar": "واشنطن",
+  "region": "americas",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "photography",
+   "motion"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/NOAA"
+ },
+ {
+  "handle": "NOAASatellites",
+  "name_ar": "أقمار نواا الصناعية",
+  "name_en": "NOAA Satellites",
+  "country": "US",
+  "city_ar": "واشنطن",
+  "region": "americas",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "motion",
+   "photography",
+   "infographic"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/NOAASatellites"
+ },
+ {
+  "handle": "NWS",
+  "name_ar": "هيئة الأرصاد الجوية الأمريكية",
+  "name_en": "US National Weather Service",
+  "country": "US",
+  "city_ar": "واشنطن",
+  "region": "americas",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/NWS"
+ },
+ {
+  "handle": "CDCgov",
+  "name_ar": "مراكز السيطرة على الأمراض",
+  "name_en": "US CDC",
+  "country": "US",
+  "city_ar": "أتلانتا",
+  "region": "americas",
+  "type": "health",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness",
+   "humor",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/CDCgov"
+ },
+ {
+  "handle": "fema",
+  "name_ar": "الوكالة الفيدرالية لإدارة الطوارئ",
+  "name_en": "FEMA",
+  "country": "US",
+  "city_ar": "واشنطن",
+  "region": "americas",
+  "type": "security",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/fema"
+ },
+ {
+  "handle": "Smithsonian",
+  "name_ar": "مؤسسة سميثسونيان",
+  "name_en": "Smithsonian Institution",
+  "country": "US",
+  "city_ar": "واشنطن",
+  "region": "americas",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "illustration"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/Smithsonian"
+ },
+ {
+  "handle": "GOVUK",
+  "name_ar": "الحكومة البريطانية",
+  "name_en": "GOV.UK",
+  "country": "GB",
+  "city_ar": "لندن",
+  "region": "europe",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/GOVUK"
+ },
+ {
+  "handle": "metoffice",
+  "name_ar": "مكتب الأرصاد الجوية البريطاني",
+  "name_en": "Met Office",
+  "country": "GB",
+  "city_ar": "إكستر",
+  "region": "europe",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/metoffice"
+ },
+ {
+  "handle": "NHSEngland",
+  "name_ar": "هيئة الصحة الوطنية الإنجليزية",
+  "name_en": "NHS England",
+  "country": "GB",
+  "city_ar": "لندن",
+  "region": "europe",
+  "type": "health",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/NHSEngland"
+ },
+ {
+  "handle": "UKParliament",
+  "name_ar": "البرلمان البريطاني",
+  "name_en": "UK Parliament",
+  "country": "GB",
+  "city_ar": "لندن",
+  "region": "europe",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "video",
+   "infographic",
+   "illustration"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/UKParliament"
+ },
+ {
+  "handle": "RoyalMintUK",
+  "name_ar": "دار سك العملة الملكية البريطانية",
+  "name_en": "The Royal Mint",
+  "country": "GB",
+  "city_ar": "لانتريسانت",
+  "region": "europe",
+  "type": "culture",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/RoyalMintUK"
+ },
+ {
+  "handle": "eEstonia",
+  "name_ar": "إي-إستونيا",
+  "name_en": "e-Estonia",
+  "country": "EE",
+  "city_ar": "تالين",
+  "region": "europe",
+  "type": "other",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/eEstonia"
+ },
+ {
+  "handle": "JMA_kishou",
+  "name_ar": "وكالة الأرصاد الجوية اليابانية",
+  "name_en": "Japan Meteorological Agency",
+  "country": "JP",
+  "city_ar": "طوكيو",
+  "region": "asia",
+  "type": "environment",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/JMA_kishou"
+ },
+ {
+  "handle": "JPN_PMO",
+  "name_ar": "مكتب رئيس الوزراء الياباني",
+  "name_en": "Prime Minister's Office of Japan",
+  "country": "JP",
+  "city_ar": "طوكيو",
+  "region": "asia",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/JPN_PMO"
+ },
+ {
+  "handle": "JapanGov",
+  "name_ar": "حكومة اليابان",
+  "name_en": "JapanGov",
+  "country": "JP",
+  "city_ar": "طوكيو",
+  "region": "asia",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/JapanGov"
+ },
+ {
+  "handle": "GovCanada",
+  "name_ar": "حكومة كندا",
+  "name_en": "Government of Canada",
+  "country": "CA",
+  "city_ar": "أوتاوا",
+  "region": "americas",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/GovCanada"
+ },
+ {
+  "handle": "Australia",
+  "name_ar": "السياحة الأسترالية",
+  "name_en": "Tourism Australia",
+  "country": "AU",
+  "city_ar": "سيدني",
+  "region": "oceania",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/Australia"
+ },
+ {
+  "handle": "nzpolice",
+  "name_ar": "شرطة نيوزيلندا",
+  "name_en": "New Zealand Police",
+  "country": "NZ",
+  "city_ar": "ولنغتون",
+  "region": "oceania",
+  "type": "security",
+  "level": "national",
+  "tags": [
+   "humor",
+   "video",
+   "awareness"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/nzpolice"
+ },
+ {
+  "handle": "Rijksoverheid",
+  "name_ar": "الحكومة الهولندية",
+  "name_en": "Rijksoverheid",
+  "country": "NL",
+  "city_ar": "لاهاي",
+  "region": "europe",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/Rijksoverheid"
+ },
+ {
+  "handle": "VisitSweden",
+  "name_ar": "زيارة السويد",
+  "name_en": "VisitSweden",
+  "country": "SE",
+  "city_ar": "ستوكهولم",
+  "region": "europe",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/VisitSweden"
+ },
+ {
+  "handle": "swedense",
+  "name_ar": "السويد (الحساب الرسمي)",
+  "name_en": "Sweden (official)",
+  "country": "SE",
+  "city_ar": "ستوكهولم",
+  "region": "europe",
+  "type": "media",
+  "level": "national",
+  "tags": [
+   "photography",
+   "humor",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/swedense",
+  "note": "handle from memory, not confirmed against official site"
+ },
+ {
+  "handle": "visitnorway",
+  "name_ar": "زيارة النرويج",
+  "name_en": "Visit Norway",
+  "country": "NO",
+  "city_ar": "أوسلو",
+  "region": "europe",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/visitnorway"
+ },
+ {
+  "handle": "visiticeland",
+  "name_ar": "زيارة آيسلندا",
+  "name_en": "Visit Iceland",
+  "country": "IS",
+  "city_ar": "ريكيافيك",
+  "region": "europe",
+  "type": "tourism",
+  "level": "national",
+  "tags": [
+   "photography",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/visiticeland",
+  "note": "handle from memory, not confirmed against official site"
+ },
+ {
+  "handle": "EU_Commission",
+  "name_ar": "المفوضية الأوروبية",
+  "name_en": "European Commission",
+  "country": "BE",
+  "city_ar": "بروكسل",
+  "region": "europe",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "infographic",
+   "motion",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/EU_Commission"
+ }
+]

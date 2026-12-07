@@ -1,0 +1,888 @@
+[
+ {
+  "handle": "Momah_SA",
+  "name_ar": "وزارة البلديات والإسكان",
+  "name_en": "Ministry of Municipalities and Housing",
+  "country": "SA",
+  "city_ar": "المملكة",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "infographic",
+   "awareness"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://momah.gov.sa"
+ },
+ {
+  "handle": "balady_gov",
+  "name_ar": "منصة بلدي",
+  "name_en": "Balady Platform",
+  "country": "SA",
+  "city_ar": "المملكة",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "awareness",
+   "infographic"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.balady.gov.sa/ar/about-balady"
+ },
+ {
+  "handle": "Sakani",
+  "name_ar": "برنامج سكني",
+  "name_en": "Sakani Housing Program",
+  "country": "SA",
+  "city_ar": "المملكة",
+  "type": "ministry",
+  "level": "national",
+  "tags": [
+   "campaigns",
+   "infographic",
+   "video"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/Sakani"
+ },
+ {
+  "handle": "Amanatalriyadh",
+  "name_ar": "أمانة منطقة الرياض",
+  "name_en": "Riyadh Region Municipality",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "campaigns",
+   "urban",
+   "video",
+   "events"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://www.alriyadh.gov.sa"
+ },
+ {
+  "handle": "holymakkah",
+  "name_ar": "أمانة العاصمة المقدسة",
+  "name_en": "Holy Capital Municipality (Makkah)",
+  "country": "SA",
+  "city_ar": "مكة المكرمة",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "campaigns",
+   "urban",
+   "awareness",
+   "photography"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/holymakkah"
+ },
+ {
+  "handle": "JeddahAmanah",
+  "name_ar": "أمانة محافظة جدة",
+  "name_en": "Jeddah Municipality",
+  "country": "SA",
+  "city_ar": "جدة",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "campaigns",
+   "urban",
+   "infographic",
+   "awareness"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.jeddah.gov.sa"
+ },
+ {
+  "handle": "AmanaAlmadinah",
+  "name_ar": "أمانة منطقة المدينة المنورة",
+  "name_en": "Madinah Region Municipality",
+  "country": "SA",
+  "city_ar": "المدينة المنورة",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "campaigns",
+   "urban",
+   "motion",
+   "awareness"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.amana-md.gov.sa"
+ },
+ {
+  "handle": "EasternEamana",
+  "name_ar": "أمانة المنطقة الشرقية",
+  "name_en": "Eastern Province Municipality",
+  "country": "SA",
+  "city_ar": "المنطقة الشرقية",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "campaigns",
+   "urban",
+   "infographic"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/EasternEamana"
+ },
+ {
+  "handle": "Alahsamun",
+  "name_ar": "أمانة الأحساء",
+  "name_en": "Al-Ahsa Municipality",
+  "country": "SA",
+  "city_ar": "الأحساء",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "photography",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.alhasa.gov.sa/"
+ },
+ {
+  "handle": "Qassimmun",
+  "name_ar": "أمانة منطقة القصيم",
+  "name_en": "Qassim Region Municipality",
+  "country": "SA",
+  "city_ar": "القصيم",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "events",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.qassim.gov.sa"
+ },
+ {
+  "handle": "asirmunicipal",
+  "name_ar": "أمانة منطقة عسير",
+  "name_en": "Asir Region Municipality",
+  "country": "SA",
+  "city_ar": "أبها",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "photography",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://ars.gov.sa/"
+ },
+ {
+  "handle": "tabukm",
+  "name_ar": "أمانة منطقة تبوك",
+  "name_en": "Tabuk Region Municipality",
+  "country": "SA",
+  "city_ar": "تبوك",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "campaigns",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/tabukm"
+ },
+ {
+  "handle": "Amanat_Hail",
+  "name_ar": "أمانة منطقة حائل",
+  "name_en": "Hail Region Municipality",
+  "country": "SA",
+  "city_ar": "حائل",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "campaigns",
+   "photography"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/Amanat_Hail"
+ },
+ {
+  "handle": "NBM_GOV",
+  "name_ar": "أمانة منطقة الحدود الشمالية",
+  "name_en": "Northern Borders Region Municipality",
+  "country": "SA",
+  "city_ar": "عرعر",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/NBM_GOV"
+ },
+ {
+  "handle": "jazansa",
+  "name_ar": "أمانة منطقة جازان",
+  "name_en": "Jazan Region Municipality",
+  "country": "SA",
+  "city_ar": "جازان",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "events",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/jazansa"
+ },
+ {
+  "handle": "NajranMunicipal",
+  "name_ar": "أمانة منطقة نجران",
+  "name_en": "Najran Region Municipality",
+  "country": "SA",
+  "city_ar": "نجران",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.najran.gov.sa/"
+ },
+ {
+  "handle": "amantalbaha",
+  "name_ar": "أمانة منطقة الباحة",
+  "name_en": "Al-Baha Region Municipality",
+  "country": "SA",
+  "city_ar": "الباحة",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "photography",
+   "video",
+   "urban"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/amantalbaha"
+ },
+ {
+  "handle": "amanataljouf",
+  "name_ar": "أمانة منطقة الجوف",
+  "name_en": "Al-Jouf Region Municipality",
+  "country": "SA",
+  "city_ar": "الجوف",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "campaigns",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/amanataljouf"
+ },
+ {
+  "handle": "tc_gov",
+  "name_ar": "أمانة محافظة الطائف",
+  "name_en": "Taif Municipality",
+  "country": "SA",
+  "city_ar": "الطائف",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/tc_gov"
+ },
+ {
+  "handle": "HafrbatinAmana",
+  "name_ar": "أمانة محافظة حفر الباطن",
+  "name_en": "Hafr Al-Batin Municipality",
+  "country": "SA",
+  "city_ar": "حفر الباطن",
+  "type": "municipality",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "awareness",
+   "campaigns"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/HafrbatinAmana"
+ },
+ {
+  "handle": "Khobar_mun",
+  "name_ar": "بلدية محافظة الخبر",
+  "name_en": "Khobar Municipality",
+  "country": "SA",
+  "city_ar": "الخبر",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban",
+   "photography",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/Khobar_mun"
+ },
+ {
+  "handle": "dhahran_mun",
+  "name_ar": "بلدية مدينة الظهران",
+  "name_en": "Dhahran City Municipality",
+  "country": "SA",
+  "city_ar": "الظهران",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban",
+   "photography",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/dhahran_mun"
+ },
+ {
+  "handle": "qatif_mun",
+  "name_ar": "بلدية محافظة القطيف",
+  "name_en": "Qatif Governorate Municipality",
+  "country": "SA",
+  "city_ar": "القطيف",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban",
+   "photography",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/qatif_mun"
+ },
+ {
+  "handle": "jubail_mun",
+  "name_ar": "بلدية محافظة الجبيل",
+  "name_en": "Jubail Municipality",
+  "country": "SA",
+  "city_ar": "الجبيل",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "awareness",
+   "urban",
+   "illustration"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/jubail_mun"
+ },
+ {
+  "handle": "Alkhafji_mun",
+  "name_ar": "بلدية محافظة الخفجي",
+  "name_en": "Khafji Municipality",
+  "country": "SA",
+  "city_ar": "الخفجي",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban"
+  ],
+  "stars": 2,
+  "confidence": "medium",
+  "source": "https://x.com/Alkhafji_mun"
+ },
+ {
+  "handle": "bqaiq_mun",
+  "name_ar": "بلدية محافظة بقيق",
+  "name_en": "Buqayq Municipality",
+  "country": "SA",
+  "city_ar": "بقيق",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban"
+  ],
+  "stars": 2,
+  "confidence": "medium",
+  "source": "https://x.com/bqaiq_mun"
+ },
+ {
+  "handle": "mun_yanbu",
+  "name_ar": "بلدية محافظة ينبع",
+  "name_en": "Yanbu Municipality",
+  "country": "SA",
+  "city_ar": "ينبع",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban",
+   "photography",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/mun_yanbu"
+ },
+ {
+  "handle": "onaizah_muni",
+  "name_ar": "بلدية عنيزة",
+  "name_en": "Unaizah Municipality",
+  "country": "SA",
+  "city_ar": "عنيزة",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban",
+   "photography"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/onaizah_muni"
+ },
+ {
+  "handle": "KHM_SA",
+  "name_ar": "بلدية خميس مشيط",
+  "name_en": "Khamis Mushait Municipality",
+  "country": "SA",
+  "city_ar": "خميس مشيط",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/KHM_SA"
+ },
+ {
+  "handle": "baladyatalula",
+  "name_ar": "بلدية محافظة العلا",
+  "name_en": "AlUla Governorate Municipality",
+  "country": "SA",
+  "city_ar": "العلا",
+  "type": "municipality",
+  "level": "city",
+  "tags": [
+   "urban"
+  ],
+  "stars": 2,
+  "confidence": "medium",
+  "source": "https://x.com/baladyatalula"
+ },
+ {
+  "handle": "RCRCSA",
+  "name_ar": "الهيئة الملكية لمدينة الرياض",
+  "name_en": "Royal Commission for Riyadh City",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "urban",
+   "3d",
+   "video",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://www.rcrc.gov.sa/"
+ },
+ {
+  "handle": "RCU_SA",
+  "name_ar": "الهيئة الملكية لمحافظة العلا",
+  "name_en": "Royal Commission for AlUla",
+  "country": "SA",
+  "city_ar": "العلا",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "video",
+   "photography",
+   "campaigns",
+   "events"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://www.rcu.gov.sa/"
+ },
+ {
+  "handle": "rcjy1",
+  "name_ar": "الهيئة الملكية للجبيل وينبع",
+  "name_en": "Royal Commission for Jubail and Yanbu",
+  "country": "SA",
+  "city_ar": "الجبيل وينبع",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "infographic",
+   "awareness"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.rcjy.gov.sa/"
+ },
+ {
+  "handle": "RCMC_KSA",
+  "name_ar": "الهيئة الملكية لمدينة مكة المكرمة والمشاعر المقدسة",
+  "name_en": "Royal Commission for Makkah City and Holy Sites",
+  "country": "SA",
+  "city_ar": "مكة المكرمة",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "video",
+   "infographic",
+   "3d",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://www.rcmc.gov.sa/"
+ },
+ {
+  "handle": "DiriyahCo",
+  "name_ar": "شركة الدرعية",
+  "name_en": "Diriyah Company (DGDA)",
+  "country": "SA",
+  "city_ar": "الدرعية",
+  "type": "giga-project",
+  "level": "city",
+  "tags": [
+   "video",
+   "3d",
+   "photography",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://www.diriyahcompany.sa/en"
+ },
+ {
+  "handle": "qiddiya_en",
+  "name_ar": "شركة القدية للاستثمار",
+  "name_en": "Qiddiya Investment Company (EN)",
+  "country": "SA",
+  "city_ar": "القدية",
+  "type": "giga-project",
+  "level": "regional",
+  "tags": [
+   "video",
+   "3d",
+   "campaigns",
+   "events"
+  ],
+  "stars": 5,
+  "confidence": "medium",
+  "source": "https://x.com/qiddiya_en"
+ },
+ {
+  "handle": "qiddiya",
+  "name_ar": "شركة القدية للاستثمار (العربي)",
+  "name_en": "Qiddiya Investment Company (AR)",
+  "country": "SA",
+  "city_ar": "القدية",
+  "type": "giga-project",
+  "level": "regional",
+  "tags": [
+   "video",
+   "3d",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/qiddiya"
+ },
+ {
+  "handle": "NEOM",
+  "name_ar": "نيوم",
+  "name_en": "NEOM",
+  "country": "SA",
+  "city_ar": "تبوك",
+  "type": "giga-project",
+  "level": "regional",
+  "tags": [
+   "video",
+   "3d",
+   "photography",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://www.neom.com/"
+ },
+ {
+  "handle": "RedSeaGlobal",
+  "name_ar": "البحر الأحمر الدولية",
+  "name_en": "Red Sea Global",
+  "country": "SA",
+  "city_ar": "البحر الأحمر",
+  "type": "giga-project",
+  "level": "regional",
+  "tags": [
+   "video",
+   "photography",
+   "campaigns",
+   "3d"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://twitter.com/redseaglobal"
+ },
+ {
+  "handle": "RedSeaGlobalAR",
+  "name_ar": "البحر الأحمر الدولية (العربي)",
+  "name_en": "Red Sea Global (AR)",
+  "country": "SA",
+  "city_ar": "البحر الأحمر",
+  "type": "giga-project",
+  "level": "regional",
+  "tags": [
+   "video",
+   "photography",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/RedSeaGlobalAR"
+ },
+ {
+  "handle": "Roshnksa",
+  "name_ar": "مجموعة روشن",
+  "name_en": "ROSHN Group",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "giga-project",
+  "level": "national",
+  "tags": [
+   "video",
+   "3d",
+   "campaigns",
+   "photography"
+  ],
+  "stars": 5,
+  "confidence": "medium",
+  "source": "https://x.com/Roshnksa"
+ },
+ {
+  "handle": "ROSHNFrontKSA",
+  "name_ar": "واجهة روشن",
+  "name_en": "ROSHN Front",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "giga-project",
+  "level": "city",
+  "tags": [
+   "events",
+   "video",
+   "photography"
+  ],
+  "stars": 4,
+  "confidence": "medium",
+  "source": "https://x.com/ROSHNFrontKSA"
+ },
+ {
+  "handle": "KingSalmanPark",
+  "name_ar": "حديقة الملك سلمان",
+  "name_en": "King Salman Park Foundation",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "giga-project",
+  "level": "city",
+  "tags": [
+   "3d",
+   "video",
+   "urban",
+   "campaigns"
+  ],
+  "stars": 5,
+  "confidence": "high",
+  "source": "https://x.com/KingSalmanPark"
+ },
+ {
+  "handle": "SportsBlvdSA",
+  "name_ar": "المسار الرياضي",
+  "name_en": "Sports Boulevard Foundation",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "giga-project",
+  "level": "city",
+  "tags": [
+   "urban",
+   "video",
+   "events",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/SportsBlvdSA"
+ },
+ {
+  "handle": "SportsBlvdEn",
+  "name_ar": "Sports Boulevard (EN)",
+  "name_en": "Sports Boulevard Foundation (EN)",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "giga-project",
+  "level": "city",
+  "tags": [
+   "urban",
+   "video",
+   "events"
+  ],
+  "stars": 3,
+  "confidence": "medium",
+  "source": "https://x.com/SportsBlvdEn"
+ },
+ {
+  "handle": "GreenRiyadh_SA",
+  "name_ar": "الرياض الخضراء",
+  "name_en": "Green Riyadh",
+  "country": "SA",
+  "city_ar": "الرياض",
+  "type": "environment",
+  "level": "city",
+  "tags": [
+   "infographic",
+   "awareness",
+   "urban",
+   "video"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/SGISaudi/status/1843281761800687712"
+ },
+ {
+  "handle": "JCD_SA",
+  "name_ar": "شركة وسط جدة للتطوير",
+  "name_en": "Jeddah Central Development Company",
+  "country": "SA",
+  "city_ar": "جدة",
+  "type": "giga-project",
+  "level": "city",
+  "tags": [
+   "3d",
+   "video",
+   "campaigns"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/JCD_SA"
+ },
+ {
+  "handle": "JeddahCentral",
+  "name_ar": "وسط جدة",
+  "name_en": "Jeddah Central",
+  "country": "SA",
+  "city_ar": "جدة",
+  "type": "giga-project",
+  "level": "city",
+  "tags": [
+   "3d",
+   "video",
+   "photography"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/JeddahCentral"
+ },
+ {
+  "handle": "MadinaAuthority",
+  "name_ar": "هيئة تطوير منطقة المدينة المنورة",
+  "name_en": "Madinah Region Development Authority",
+  "country": "SA",
+  "city_ar": "المدينة المنورة",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "infographic",
+   "campaigns",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://www.mda.gov.sa/"
+ },
+ {
+  "handle": "asda_aseer",
+  "name_ar": "هيئة تطوير منطقة عسير",
+  "name_en": "Asir Development Authority",
+  "country": "SA",
+  "city_ar": "أبها",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "campaigns",
+   "events",
+   "infographic"
+  ],
+  "stars": 4,
+  "confidence": "high",
+  "source": "https://x.com/asda_aseer"
+ },
+ {
+  "handle": "SDA_Sharqia",
+  "name_ar": "هيئة تطوير المنطقة الشرقية",
+  "name_en": "Eastern Province Development Authority",
+  "country": "SA",
+  "city_ar": "الدمام",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "infographic",
+   "events",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/SDA_Sharqia"
+ },
+ {
+  "handle": "MakkahAuthority",
+  "name_ar": "هيئة تطوير منطقة مكة المكرمة",
+  "name_en": "Makkah Region Development Authority",
+  "country": "SA",
+  "city_ar": "مكة المكرمة",
+  "type": "authority",
+  "level": "regional",
+  "tags": [
+   "infographic",
+   "urban"
+  ],
+  "stars": 3,
+  "confidence": "high",
+  "source": "https://x.com/MakkahAuthority"
+ }
+]
